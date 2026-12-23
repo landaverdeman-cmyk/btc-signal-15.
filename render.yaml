@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: btc-signal-15
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
